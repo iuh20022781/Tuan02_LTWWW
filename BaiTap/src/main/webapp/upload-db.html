@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Upload to Database</title>
+    <style>
+        body{font-family:Arial,sans-serif;background:#f6f6f6;padding:24px}
+        .card{max-width:560px;margin:auto;background:#fff;padding:20px;border-radius:10px;box-shadow:0 2px 16px rgba(0,0,0,.06)}
+        h2{text-align:center;margin:0 0 16px}
+        table{width:100%}
+        td{padding:6px}
+        .actions{display:flex;gap:10px}
+        .btn{padding:8px 16px;border:0;border-radius:6px;background:#0d6efd;color:#fff;cursor:pointer}
+    </style>
+</head>
+<body>
+<div class="card">
+    <h2>File Upload to Database (multipart/form-data)</h2>
+
+    <form method="post" action="upload-db" enctype="multipart/form-data">
+        <table>
+            <tr>
+                <td>First Name:</td>
+                <td><input type="text" name="firstName" size="50" required></td>
+            </tr>
+            <tr>
+                <td>Last Name:</td>
+                <td><input type="text" name="lastName" size="50" required></td>
+            </tr>
+            <tr>
+                <td>Portrait Photo:</td>
+                <td><input type="file" name="photo" accept="image/*" required></td>
+            </tr>
+            <tr>
+                <td colspan="2" class="actions">
+                    <button class="btn" type="submit">Save</button>
+                    <button type="reset">Reset</button>
+                </td>
+            </tr>
+        </table>
+    </form>
+
+    <p style="margin-top:10px"><a href="index.jsp">← Về trang chủ</a></p>
+</div>
+</body>
+</html>

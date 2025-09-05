@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Upload multi-files</title>
+    <style>
+        body{font-family:Arial, sans-serif;background:#f6f6f6;padding:24px}
+        .card{max-width:520px;margin:auto;background:#fff;padding:20px;border-radius:10px;box-shadow:0 2px 16px rgba(0,0,0,.06)}
+        h2{text-align:center;margin:0 0 16px}
+        .row{display:flex;align-items:center;gap:12px;margin:8px 0}
+        .row label{width:70px;color:#555}
+        .actions{display:flex;gap:10px;justify-content:center;margin-top:14px}
+        button{padding:8px 16px;border:0;border-radius:6px;cursor:pointer}
+        .primary{background:#0d6efd;color:#fff}
+    </style>
+</head>
+<body>
+<div class="card">
+    <h2>Upload multi-files</h2>
+
+    <!-- Cách 1: 5 input (giống ảnh đề) -->
+    <form action="upload" method="post" enctype="multipart/form-data">
+        <div class="row"><label>File #1:</label><input type="file" name="file"/></div>
+        <div class="row"><label>File #2:</label><input type="file" name="file"/></div>
+        <div class="row"><label>File #3:</label><input type="file" name="file"/></div>
+        <div class="row"><label>File #4:</label><input type="file" name="file"/></div>
+        <div class="row"><label>File #5:</label><input type="file" name="file"/></div>
+        <div class="actions">
+            <button class="primary" type="submit">Upload</button>
+            <button type="reset">Reset</button>
+        </div>
+    </form>
+
+    <hr style="margin:18px 0">
+
+    <!-- Cách 2 (tiện hơn): 1 input cho phép chọn nhiều file -->
+    <form action="upload" method="post" enctype="multipart/form-data">
+        <div class="row"><label>Files:</label><input type="file" name="files" multiple/></div>
+        <div class="actions">
+            <button class="primary" type="submit">Upload</button>
+        </div>
+    </form>
+
+    <p style="margin-top:12px;text-align:center"><a href="index.jsp">← Về trang chủ</a></p>
+</div>
+</body>
+</html>
